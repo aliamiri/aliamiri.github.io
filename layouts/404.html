@@ -1,24 +1,16 @@
-{{ define "main" }}
-<style>
-  html {
-    scroll-behavior: smooth;
-  }
-
-  body {
-    font-family: "Roboto", sans-serif;
-    background-color: #eaedf0;
-  }
-</style>
-<div class="container">
-  <div class="row justify-centent-center py-5">
-    <div class="display-4 font-weight-bold text-center col p-5">
-      {{ if eq .Site.Params.version 3 }}
-      <span class="text-dark">404 page not found</span>
-      {{ else }} 404 page not found {{ end }}
-      <div class="text-center p-5">
-        <a href="{{ .Site.BaseURL }}" class="font-weight-bold btn btn-primary rounded-pill p-3 mb-2">Back to Home</a>
-      </div>
-    </div>
-  </div>
-</div>
-{{ end }}
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <link rel="icon" href="/images/fav.png" type="image/png">
+  <link rel="stylesheet" href="/css/portfolio.css">
+  <title>Page not found — Ali Amiri</title>
+</head>
+<body>
+  <header class="site-header"><div class="container header-inner"><a class="brand" href="/"><span class="brand-mark">AA<span class="brand-dot">.</span></span><span class="brand-name">Ali Amiri</span></a></div></header>
+  <main class="hero"><div class="container hero-inner"><div class="hero-copy"><p class="eyebrow"><span class="eyebrow-line"></span> 404 / PAGE NOT FOUND</p><h1>This page has <em>moved on.</em></h1><p class="hero-description">The address may have changed. The main portfolio is a good place to pick things up.</p><a class="button button-primary" href="/">Back to home <span aria-hidden="true">↗</span></a></div></div></main>
+  <footer class="site-footer"><div class="container footer-inner"><span>© 2026 Ali Amiri</span><a href="mailto:aliamiri68@gmail.com">Get in touch</a></div></footer>
+</body>
+</html>

@@ -1,176 +1,92 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-{{ if eq .Site.Params.version 1 }}
-
 <head>
-  <title>{{- .Site.Title -}}</title>
-  <!-- stylesheets -->
-  <link rel="stylesheet" href="/css/bootstrap.min.css">
-  <link rel="stylesheet" href="/css/all.min.css" media="all">
-  <link rel="stylesheet" href="/css/fontawesome.min.css" media="all">
-  <link rel="stylesheet" href="/css/v1/v1.css">
-  <!-- Fonts -->
-  <link href="https://fonts.googleapis.com/css2?family=PT+Serif&display=swap" rel="stylesheet">
-  <meta name="description" content="{{ .Site.Params.description }}">
-  {{ template "_internal/google_analytics.html" . }}
-  {{- partial "sections/v1/head.html" . -}}
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="description" content="Ali Amiri is an engineering leader focused on backend systems, distributed platforms, and fintech.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Ali Amiri — Engineering Leader">
+  <meta property="og:description" content="Engineering leadership across payments, distributed systems, and product delivery.">
+  <meta property="og:url" content="https://aliamiri.github.io/">
+  <link rel="canonical" href="https://aliamiri.github.io/">
+  <link rel="icon" href="/images/fav.png" type="image/png">
+  <link rel="stylesheet" href="/css/portfolio.css">
+  <title>Ali Amiri — Engineering Leader</title>
 </head>
-
 <body>
-  {{- partial "sections/v1/home.html" . -}}
-  {{- partial "sections/v1/blog.html" . -}}
-  {{- partial "sections/v1/about.html" . -}}
-  {{- partial "sections/v1/do_things.html" . -}}
-  {{- partial "sections/v1/projects.html" . -}}
-  {{- partial "sections/v1/contact.html" . -}}
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="Ali Amiri, home"><span class="brand-mark">AA<span class="brand-dot">.</span></span><span class="brand-name">Ali Amiri</span></a>
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="#about">About</a>
+        <a href="#experience">Experience</a>
+        <a href="#expertise">Expertise</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <a class="header-cta" href="/resume.pdf" download>Download CV <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
 
-  {{- partial "sections/v1/footer.html" . -}}
-  {{- partial "sections/v1/scripts.html" . -}}
+  <main id="main">
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="eyebrow-line"></span> Engineering manager · Backend &amp; distributed systems · Fintech</p>
+          <h1 id="hero-title">Building teams and systems <em>that scale.</em></h1>
+          <p class="hero-description">I’m Ali Amiri, an engineering leader with 15 years of experience turning complex business problems into reliable platforms and strong teams.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#experience">Explore my work <span aria-hidden="true">↗</span></a>
+            <a class="button button-ghost" href="mailto:aliamiri68@gmail.com">Get in touch <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+        <div class="hero-aside" aria-label="Career highlights">
+          <div class="hero-aside-top"><span>AT A GLANCE</span><span class="aside-spark" aria-hidden="true">✳</span></div>
+          <div class="stat"><strong>15<span>+</span></strong><span>years in engineering</span></div>
+          <div class="stat"><strong>5<span>+</span></strong><span>years in leadership</span></div>
+          <div class="stat"><strong>10B<span>+</span></strong><span>events processed per day<br>at Tapsell</span></div>
+          <div class="hero-aside-bottom">Engineering <span class="aside-arrow" aria-hidden="true">↗</span> Product <span class="aside-arrow" aria-hidden="true">↗</span> People</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section about-section" id="about" aria-labelledby="about-title">
+      <div class="container split-section">
+        <div class="section-intro"><span class="section-number">01 / ABOUT</span><h2 id="about-title">A practical approach to ambitious work.</h2></div>
+        <div class="prose">
+          <p>My work sits at the intersection of technical strategy, organizational leadership, system architecture, and product execution. I currently lead engineering and product teams across financial services, driver acquisition, and customer support at TAPSI.</p>
+          <p>Across fintech, e-commerce, adtech, and consumer technology, I’ve helped teams build reliable systems, improve delivery, and turn difficult operational challenges into measurable outcomes.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section experience-section" id="experience" aria-labelledby="experience-title">
+      <div class="container">
+        <div class="section-heading"><div><span class="section-number">02 / EXPERIENCE</span><h2 id="experience-title">Where I’ve made an impact.</h2></div><p>Selected roles and contributions</p></div>
+        <div class="timeline">
+          <article class="role"><div class="role-meta"><span class="role-period">2025 — Present</span><span class="role-location">Tehran, Iran</span></div><div class="role-content"><div class="role-top"><h3>TAPSI</h3><span class="current-pill">Current</span></div><p class="role-title">Accountable Lead, Operations (Engineering &amp; Product)</p><ul><li>Lead three cross-functional teams across financial services, driver acquisition, and customer support, with 12 team members and three direct reports.</li><li>Own the financial-services roadmap across settlement, payment reliability, tax reconciliation, and payout availability, driving instant-settlement coverage from 55% toward 90%.</li><li>Lead acquisition initiatives to reduce false-positive blocking from 25% to 15%, generate 10,000 new MQLs, and cut verification time by 30%.</li><li>Led AI-powered support improvements that increased call-center operational capacity by approximately 7%.</li><li>Drive architecture, prioritization, hiring, performance management, and execution across Engineering, Product, Finance, Operations, and Customer Support.</li></ul></div></article>
+          <article class="role"><div class="role-meta"><span class="role-period">2023 — 2025</span><span class="role-location">Tehran, Iran</span></div><div class="role-content"><h3>Bankino</h3><p class="role-title">Technical Team Manager · Nov 2023 – Jun 2025</p><ul><li>Led technical modernization of the digital banking platform, enabling approximately 3× growth while improving scalability and delivery speed.</li><li>Directed architecture, priorities, engineering quality, and collaboration with product and business stakeholders.</li><li>Reduced technical bottlenecks to accelerate delivery of new banking capabilities.</li></ul></div></article>
+          <article class="role"><div class="role-meta"><span class="role-period">2023</span><span class="role-location">Tehran, Iran</span></div><div class="role-content"><h3>Digikala</h3><p class="role-title">Engineering Manager · Jan – Nov 2023</p><ul><li>Managed a cross-functional team of approximately 15 across engineering, QA, and product.</li><li>Led migration of core functionality toward microservices while maintaining delivery continuity and team productivity.</li><li>Balanced product delivery with architecture, engineering quality, and team development.</li></ul></div></article>
+          <article class="role"><div class="role-meta"><span class="role-period">2021 — 2023</span><span class="role-location">Tehran, Iran</span></div><div class="role-content"><h3>Tapsell</h3><p class="role-title">Team Lead · Apr 2021 – Jan 2023</p><ul><li>Led the backend team behind core advertising and high-volume event-processing infrastructure.</li><li>Designed a distributed platform processing more than 10 billion advertising events per day.</li><li>Designed idempotent ingestion and aggregation for duplicate and late-arriving events, and curated event datasets for machine-learning and bidding systems.</li></ul></div></article>
+          <article class="role"><div class="role-meta"><span class="role-period">2020 — 2021</span><span class="role-location">Vancouver, Canada · Remote</span></div><div class="role-content"><h3>Royalty</h3><p class="role-title">Chief Technology Officer · Jun 2020 – Apr 2021</p><ul><li>Led the full software development lifecycle across architecture, engineering delivery, client collaboration, and team management.</li><li>Defined platform architecture and the technical roadmap, and established automated testing and deployment practices.</li></ul></div></article>
+          <article class="role"><div class="role-meta"><span class="role-period">2018 — 2019</span><span class="role-location">Tehran, Iran</span></div><div class="role-content"><h3>Movic</h3><p class="role-title">Team Lead · Apr 2018 – Jun 2019</p><ul><li>Designed the architecture of a video-streaming platform and led the engineering team responsible for implementation and delivery.</li></ul></div></article>
+          <article class="role"><div class="role-meta"><span class="role-period">2016 — 2018</span><span class="role-location">Tehran, Iran</span></div><div class="role-content"><h3>Ayeneye Jadoo (Magic Mirror)</h3><p class="role-title">Senior Software Engineer · Dec 2016 – Apr 2018</p><ul><li>Designed and implemented distributed backend and multimedia-streaming systems, contributing to architecture, performance, and production delivery.</li></ul></div></article>
+          <article class="role"><div class="role-meta"><span class="role-period">2011 — 2016</span><span class="role-location">Tehran, Iran</span></div><div class="role-content"><h3>Asan Pardakht &amp; Fanap</h3><p class="role-title">Software Engineer · Jun 2011 – Mar 2016</p><ul><li>Built backend and enterprise systems across fintech, payments, core-banking simulation, USSD services, and loyalty platforms.</li><li>Contributed to payment architecture, CI/CD, integration testing, and production delivery.</li></ul></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section expertise-section" id="expertise" aria-labelledby="expertise-title">
+      <div class="container split-section"><div class="section-intro"><span class="section-number">03 / EXPERTISE</span><h2 id="expertise-title">The work I bring to the table.</h2></div><div class="expertise-grid"><span>Engineering leadership</span><span>Payments &amp; banking</span><span>Distributed systems</span><span>Technical strategy</span><span>Reliability &amp; incident management</span><span>Hiring &amp; coaching</span></div></div>
+    </section>
+
+    <section class="section credentials-section" aria-labelledby="credentials-title">
+      <div class="container"><div class="section-heading"><div><span class="section-number">04 / BACKGROUND</span><h2 id="credentials-title">Beyond the day-to-day.</h2></div></div><div class="credentials-grid"><div class="credential-card"><span class="card-label">EDUCATION</span><h3>M.S. Artificial Intelligence</h3><p>Sharif University of Technology · 2019–2022</p><h3>B.S. Information Technology</h3><p>University of Tehran · 2007–2014</p></div><div class="credential-card"><span class="card-label">PUBLICATION</span><h3>DMNP: A Deep Learning Approach for Missing Node Prediction in Partially Observed Graphs</h3><p>Co-author · IEEE/ACM ASONAM 2022, pp. 76–79</p></div><div class="credential-card"><span class="card-label">HONORS</span><h3>4th place</h3><p>Computer Engineering Master’s Entrance Exam · 2019 · approximately 10,000 participants</p><h3>Bronze medal</h3><p>Iranian Mathematical Olympiad · 2005</p></div></div></div>
+    </section>
+
+    <section class="contact-section" id="contact" aria-labelledby="contact-title"><div class="container contact-inner"><div><span class="section-number">05 / CONTACT</span><h2 id="contact-title">Let’s build something <em>meaningful.</em></h2><p>Open to conversations about engineering leadership, complex systems, and product challenges.</p></div><div class="contact-actions"><a class="button button-light" href="mailto:aliamiri68@gmail.com">Send an email <span aria-hidden="true">↗</span></a><a href="https://www.linkedin.com/in/aliamiriakh/" rel="me">LinkedIn <span aria-hidden="true">↗</span></a><a href="https://github.com/aliamiri" rel="me">GitHub <span aria-hidden="true">↗</span></a></div></div></section>
+  </main>
+  <footer class="site-footer"><div class="container footer-inner"><span>© 2026 Ali Amiri</span><span>Built for clarity, scale, and impact.</span><a href="#top">Back to top ↑</a></div></footer>
 </body>
-{{ else if eq .Site.Params.version 2 }}
-
-<head>
-  <title>{{- .Site.Title -}}</title>
-  <meta name="description" content="{{ .Site.Params.description }}">
-  <!-- Fonts -->
-  <link rel="preconnect" href="https://fonts.gstatic.com">
-  <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet"
-    media="all">
-  {{ template "_internal/google_analytics.html" . }}
-  {{- partial "sections/v2/head.html" . -}}
-</head>
-
-<body>
-  {{- partial "sections/v2/header.html" . -}}
-  {{- partial "sections/v2/about.html" . -}}
-  {{- partial "sections/v2/do_things.html" . -}}
-  {{- partial "sections/v2/footer.html" . -}}
-  {{- partial "sections/v2/scripts.html" . -}}
-</body>
-
-{{ else if eq .Site.Params.version 3 }}
-
-<head>
-  <title>{{- .Site.Title -}}</title>
-  <meta name="description" content="{{ .Site.Params.description }}">
-
-
-  <!-- Fonts -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR&display=swap" rel="stylesheet">
-  {{- partial "sections/v3/head.html" . -}}
-  <link rel="stylesheet" href="/css/v3/v3.css" media="all">
-  <link rel="stylesheet" href="/css/v3/navbar-footer.css" media="all">
-  <link rel="stylesheet" href="/css/v3/loader.css" />
-
-  <!-- aos -->
-  <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
-</head>
-
-<body class="text-dark">
-  <!--<div id="loader" class="center"></div>-->
-  <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
-  <script>
-    AOS.init();
-  </script>
-  <div>
-    {{- partial "sections/v3/navbar.html" . -}}
-
-    {{ if .Site.Params.disable_home }}
-    {{ else }}
-    {{- partial "sections/v3/home.html" . -}}
-    {{ end }}
-
-    {{ if .Site.Params.disable_about }}
-    {{ else }}
-    {{- partial "sections/v3/about.html" . -}}
-    {{ end }}
-
-    {{ if .Site.Params.disable_experience }}
-    {{ else }}
-    {{- partial "sections/v3/experience.html" . -}}
-    {{ end }}
-
-    {{ if .Site.Params.disable_education }}
-    {{ else }}
-    {{- partial "sections/v3/education.html" . -}}
-    {{ end }}
-
-    {{ if .Site.Params.disable_projects }}
-    {{ else }}
-    {{- partial "sections/v3/projects.html" . -}}
-    {{ end }}
-
-    {{ if .Site.Params.disable_achievements }}
-    {{ else }}
-    {{- partial "sections/v3/achievements.html" . -}}
-    {{ end }}
-
-    {{ if .Site.Params.disable_contact }}
-    {{ else }}
-    {{- partial "sections/v3/contact.html" . -}}
-    {{ end }}
-
-    {{- partial "sections/v3/footer.html" . -}}
-    {{- partial "sections/v3/scripts.html" . -}}
-  </div>
-  <script>
-    /*
-    document.onreadystatechange = function () {
-      if (document.readyState !== "complete") {
-        document.querySelector(
-          "body").style.visibility = "hidden";
-        document.querySelector(
-          "#loader").style.visibility = "visible";
-      } else {
-        document.querySelector(
-          "#loader").style.display = "none";
-        document.querySelector(
-          "body").style.visibility = "visible";
-      }
-    };
-    */
-    $(".darkmode-label").click(function () {
-      $("body").toggleClass("darkmode");
-      $(".fa-moon").toggleClass("d-none");
-      $(".fa-sun").toggleClass("d-none");
-      $(".about-backdark").toggleClass("about-back");
-      $(".education-backdark").toggleClass("education-back");
-      $(".achievements-backdark").toggleClass("achievements-back");
-      $("nav").toggleClass("navbar-dark");
-      $("nav").toggleClass("navbar-light");
-      $(".text-dark").addClass("darkmode-text-dark").removeClass("text-dark");
-      $(".text-muted")
-        .addClass("darkmode-text-muted")
-        .removeClass("text-muted");
-      if ($("input.custom-control-input").is(":checked")) {
-        $(".darkmode-text-dark")
-          .addClass("text-dark")
-          .removeClass("darkmode-text-dark");
-        $(".darkmode-text-muted")
-          .addClass("text-muted")
-          .removeClass("darkmode-text-muted");
-      }
-    });
-    if ($("input.custom-control-input").is(":checked")) {
-      $("body").toggleClass("darkmode");
-      $(".fa-moon").addClass("d-none");
-      $(".fa-sun").removeClass("d-none");
-      $("nav").toggleClass("navbar-dark");
-      $("nav").toggleClass("navbar-light");
-      $(".text-dark").addClass("darkmode-text-dark").removeClass("text-dark");
-      $(".text-muted")
-        .addClass("darkmode-text-muted")
-        .removeClass("text-muted");
-      $(".about-backdark").toggleClass("about-back");
-      $(".education-backdark").toggleClass("education-back");
-      $(".achievements-backdark").toggleClass("achievements-back");
-    }
-  </script>
-</body>
-{{ else }}
-
-{{ end }}
-
 </html>
